@@ -18,6 +18,7 @@ It includes a custom font that I designed myself to show my handwriting style.
 ## How to View
 Open `index.html` in any web browser.  
 Make sure the `fonts` folder is in the same directory so the custom font loads correctly.
+Or visit [here](https://aamirkpathan.github.io/customfontwebsite/)
 
 ## Project Structure
 project/
